@@ -1,0 +1,11 @@
+[package]
+name = "connect4-engine"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "connect4_engine"
+
+[dependencies]
+search-core = { path = "../../brain/search-core" }
+

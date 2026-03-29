@@ -3,12 +3,16 @@ name = "fianco_brain"
 version = "0.1.0"
 edition = "2021"
 
+[workspace]
+members = ["search-core"]
+
 [lib]
 name = "fianco_brain"
-crate-type = ["cdylib"]
+crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 pyo3 = { version = "0.16.2", features = ["extension-module"] }
 numpy = "0.16.0"
 rand = "0.8"
 ndarray = "0.15"
+search-core = { path = "search-core" }

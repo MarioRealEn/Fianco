@@ -1,0 +1,4 @@
+[workspace]
+members = ["connect4-engine", "connect4-py"]
+resolver = "2"
+

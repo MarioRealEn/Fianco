@@ -1,0 +1,13 @@
+[package]
+name = "connect4-py"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "connect4_py"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.16.2", features = ["extension-module"] }
+connect4-engine = { path = "../connect4-engine" }
+
